@@ -1,1 +1,1 @@
-Code to the challenges provided by the HackerRank team.
+Solutions to the challenges; these challenges are provided by the HackerRank team.
